@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" role="img" aria-label="Retrato de perfil de marcador de posición">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#14181B" stroke-opacity="0.055"/>
+    </pattern>
+  </defs>
+
+  <rect width="720" height="900" fill="#EFEBE1"/>
+  <rect width="720" height="900" fill="url(#grid)"/>
+
+  <circle cx="360" cy="392" r="244" fill="#0E6B4F" fill-opacity="0.09"/>
+  <path d="M360 118a274 274 0 0 1 0 548" fill="none" stroke="#0E6B4F" stroke-opacity="0.45" stroke-width="2"/>
+
+  <rect x="28" y="28" width="664" height="844" fill="none" stroke="#14181B" stroke-opacity="0.22"/>
+
+  <rect x="326" y="424" width="68" height="150" fill="#14181B"/>
+  <circle cx="360" cy="352" r="116" fill="#14181B"/>
+  <path d="M150 830c0-142 94-244 210-244s210 102 210 244Z" fill="#14181B"/>
+
+  <path d="M150 830h420" stroke="#0E6B4F" stroke-width="3"/>
+
+  <g fill="#14181B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="54" y="78" font-size="17" letter-spacing="4" opacity="0.55">RETRATO / 01</text>
+    <text x="54" y="856" font-size="13" letter-spacing="3" opacity="0.42">ASSETS / IMG / PROFILE.SVG</text>
+  </g>
+</svg>

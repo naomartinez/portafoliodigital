@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Marcador de posición de proyecto: terminal de código">
+  <defs>
+    <pattern id="g3" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#14181B" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="500" fill="#F1EDE4"/>
+  <rect width="800" height="500" fill="url(#g3)"/>
+
+  <rect x="96" y="86" width="608" height="328" fill="#14181B"/>
+  <path d="M96 128h608" stroke="#F1EDE4" stroke-opacity="0.18"/>
+  <g fill="#F1EDE4" fill-opacity="0.4">
+    <circle cx="120" cy="107" r="5"/>
+    <circle cx="140" cy="107" r="5"/>
+    <circle cx="160" cy="107" r="5"/>
+  </g>
+  <text x="652" y="112" fill="#F1EDE4" fill-opacity="0.35" font-family="ui-monospace, monospace" font-size="11" letter-spacing="2">JS</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
+    <text x="128" y="172" fill="#57C79A">const</text>
+    <text x="176" y="172" fill="#F1EDE4">datos = [</text>
+    <text x="128" y="202" fill="#F1EDE4" fill-opacity="0.55">// una sola fuente de contenido</text>
+    <text x="176" y="232" fill="#8FB0FF">{</text>
+    <text x="200" y="232" fill="#F1EDE4">sesion: 06,</text>
+    <text x="200" y="262" fill="#F1EDE4">publicada: </text>
+    <text x="312" y="262" fill="#57C79A">true</text>
+    <text x="176" y="292" fill="#8FB0FF">}</text>
+    <text x="128" y="322" fill="#F1EDE4">];</text>
+    <text x="128" y="366" fill="#F1EDE4" fill-opacity="0.45">$ git push origin main</text>
+    <text x="128" y="392" fill="#57C79A">✓ deploy · github.io</text>
+  </g>
+
+  <rect x="96" y="414" width="112" height="3" fill="#0E6B4F"/>
+
+  <g fill="#14181B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="96" y="64" font-size="13" letter-spacing="3" opacity="0.5">PROYECTO / 03</text>
+    <text x="620" y="462" font-size="12" letter-spacing="2" opacity="0.4">JS / DOM</text>
+  </g>
+</svg>
